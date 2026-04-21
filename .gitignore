@@ -1,0 +1,23 @@
+# Sekrety — nigdy do repozytorium
+monitor.env
+*.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+
+# Narzędzia
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Logi i raporty lokalne
+monitor.log
+*.log
+reports.jsonl

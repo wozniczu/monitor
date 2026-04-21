@@ -1,0 +1,4 @@
+pyserial>=3.5
+requests>=2.31
+paramiko>=3.4
+pymodbus>=3.8
